@@ -289,6 +289,12 @@ section
     height: 444px;
     object-fit: cover;
 }
+#REM3Image
+{
+    width: 350px;
+    height: 444px;
+    object-fit: cover;
+}
 .main-section div a ul li p
 {
     color: rgb(220, 220, 220);

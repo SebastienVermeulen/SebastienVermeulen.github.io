@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Sebastien Vermeulen</title>
+    <meta property="title" content="Sebastien Vermeulen">
+    <meta property="description" content="Remothered: Red Nun's Legacy">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sebastienvermeulen.github.io/Games/REM3.html">
+    <meta property="og:title" content="Sebastien Vermeulen">
+    <meta property="og:description" content="Remothered: Red Nun's Legacy">
+    <meta property="og:image" content="https://sebastienvermeulen.github.io/images/REM3_cover.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://sebastienvermeulen.github.io/Games/REM3.html">
+    <meta property="twitter:title" content="Sebastien Vermeulen">
+    <meta property="twitter:description" content="Remothered: Red Nun's Legacy">
+    <meta property="twitter:image" content="https://sebastienvermeulen.github.io/images/REM3_cover.jpg">
+
+    <link rel="stylesheet" href="../header.css">
+    <link rel="stylesheet" href="REM3.css">
+    <link rel="stylesheet" href="../footer.css">
+    <meta id="viewport" name="viewport">
+</head>
+<body>
+    <header>
+        <link rel="icon" href="../images/profile.png">
+        <nav>
+            <input type="checkbox" class="toggler">
+            <div class="hamburger"><div></div></div>
+            <div class="menu">
+                <div class="icon">
+                    <img src="../images/Icoon.png?raw=true" alt="icon">
+                </div>
+                <div class="social">
+                    <ul>
+                        <li class="social-link"><a href="https://www.linkedin.com/in/sebastien-vermeulen-ab0900194/">
+                            <img src="../images/linkedin_symbol.png?raw=true" alt="linkedin-symbol">
+                        </a></li>
+                        <li class="social-link"><a href="https://github.com/SebastienVermeulen">
+                            <img src="../images/github_symbol.png?raw=true" alt="linkedin-symbol">
+                        </a></li>
+                        <li class="social-link"><a href="mailto:Sebastienvermeulen123@gmail.com">
+                            <img src="../images/email_symbol.png?raw=true" alt="email-symbol">
+                        </a></li>
+                    </ul>
+                </div>
+                <div class="links">
+                    <ul>
+                        <a href="../index.html">
+                            <li class="title">
+                                <h1>SEBASTIEN VERMEULEN</h1>
+                                <p>- Senior Graphics Programmer -</p>
+                            </li>
+                        </a>
+                    </ul>
+                    <ul>
+                        <li class="nav-link"><a href="../index.html">Work</a></li>
+                        <li class="nav-link"><a href="../Resume.html">Resume</a></li>
+                        <li class="nav-link"><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <section class="main-section">
+        <div class="title">
+            <h1>Remothered: Red Nun's Legacy</h1>
+            <p>High fidelity cinematic horror experience, with a longrunning dark and twisted story</p>
+        </div>
+        <div class="discription">
+            <a href="https://remothered.com/" target="_blank">
+            <img src="../images/REM3_cover.jpg" alt="SF-gameplay-1">
+            </a>
+            <p>
+                Your daughter has been kidnapped. Enter a nightmare to save her, survive what hunts you, 
+                and uncover the Red Nun’s truth through retrocognition, mirror abilities and moth manipulation. 
+                A modern return to classic survival horror with an Italian neo-giallo twist.
+                <br><br>
+                -
+                <br><br>
+                The gameplay consists of an over the shoulder camera exploration of a rich and detailed invironment.
+                Intersperced by several cinematic sections which further the story while showing the technical artistry used in the game.
+                This on a wide array of consoles with vastly differing capabilities.
+            </p>
+        </div>
+        <div class="game">
+            <div class="contribution">
+                <h2>The Making of</h2>
+                <div>
+                    <div class="contribution-short-1">
+                        <h3>In short my contributions are as follows:</h3>
+                        <ul>
+	                        <li>General Optimizations, data & content</li>
+                            <li class="sublist"><ul>
+                                Managing the optimizations for the following consoles:
+                                <li>PS5</li>
+                                <li>XSX/XSS</li>
+                                <li>Switch2</li>
+                                <li>Steamdeck</li>
+                                <li>ROGAlly(X)</li>
+                            </ul></li>
+	                        <li>Runtime memory budget management</li>
+                            <li>Debugging material glitches</li>
+                            <li>Detailing asset work for other departments</li>
+                        </ul>
+                    </div>
+                    <div class="video">
+                        <iframe src="https://www.youtube.com/embed/HLfhqAgIwpA?si=gIgX9GEcS7num1zW" title="YouTube video player" frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen><img src="../images/REM3_cover.jpg" alt="SF-gameplay-1"></iframe>
+                    </div>
+                </div>
+                <div class="contribution-detail">
+                    <div>
+                        <h3>Asset optimizations:</h3>
+                        <p>
+                            Often the main issue surrounding the development of the game was the speed at which things were moving forewards.
+                            Normally this isn't ever a complaint, as we want the game's development to be smooth sailing.
+                            But in this case it made it so that some bad assets slipped through the cracks.
+                            These weren't issues that were particularly bad in the sense that the problematic assets could easily be filtered and adjusted.
+                            <br><br>
+                            Some examples are:
+                            <ul>
+                                <li>excessive trianglecounts</li>
+                                <li>unneeded masked flags</li>
+                                <li>missing setup for automatic collections ISM's</li>
+                            </ul>
+                        </p>
+                        <p>
+                            Unreal Engine 5 has many tools for this in both the editor and builds. Although, in builds you of course have to rely on CVars and UnrealInsights.
+                        </p>
+                    </div>
+                    <div>
+                        <h3>Console porting:</h3>
+                        <p>
+                            When it comes to consoles we needed a solid foundation to start with.
+                            Normally this would involve diving deep into the engine and selecting what features are of essence. So that the unneeded cycles can be cut.
+                            However, since a large portion of the game was already established with legacy content and logic, not to mention the tight deadline,
+                            I found it inapropriate to start fundamentally changing the rendering pipeline at that point, outside of quick Cvar based adjustements.
+                            Hence the initial focus on assets above.
+                            <br><br>
+                            Instead, I went ahead and reorganised the ini-file setup so that the appropriate order of initialization was followed.
+                            Making it much easier to maintain the look of the game across the platforms. As most of the artistically tuned Cvars would stay the same.
+                            This also made it much easier in the long term to maintain these settings.
+                            <br><br>
+                            The largest fundamental choices I had to make were for the mobile consoles: Switch2, Steamdeck, and the ROGAlly(X).
+                            These initially suffered under the massive overhead, created by: Nanite, Lumen, VSM, and Megalights.
+                            But with the new pruned assets, this was much improved. Allowing for parity on almost all features. Major exceptions include Lumen.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <footer>
+            <p><strong>Sebastien Vermeulen</strong> - Tel.:+32(0)49/424.17.86 - E-mail: Sebastienvermeulen123@gmail.com</p>
+        </footer>
+    </section>
+</body>
+</html>
